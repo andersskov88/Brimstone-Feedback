@@ -1,16 +1,22 @@
 name: Bug report
 description: Something on the site does not work
-labels: [bug]
+labels:
+  - bug
 body:
   - type: markdown
-    attributes: {value: "Reports are public. Do not write personal details."}
+    attributes:
+      value: "Reports are public. Do not write personal details."
   - type: textarea
     id: what
-    attributes: {label: What went wrong?}
-    validations: {required: true}
+    attributes:
+      label: "What went wrong?"
+    validations:
+      required: true
   - type: textarea
     id: steps
-    attributes: {label: Steps to reproduce}
+    attributes:
+      label: "Steps to reproduce"
   - type: input
     id: device
-    attributes: {label: Device and browser}
+    attributes:
+      label: "Device and browser"
