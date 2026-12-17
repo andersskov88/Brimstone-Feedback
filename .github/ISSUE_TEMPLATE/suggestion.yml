@@ -1,0 +1,8 @@
+name: Suggestion
+description: An idea for the site
+labels: [suggestion]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: Your idea}
+    validations: {required: true}

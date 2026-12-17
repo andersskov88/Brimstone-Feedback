@@ -1,0 +1,12 @@
+name: Data error
+description: A card, stat or text is wrong
+labels: [data-error]
+body:
+  - type: input
+    id: card
+    attributes: {label: Which card? (e.g. Item - Katana)}
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes: {label: What is wrong, and what should it say?}
+    validations: {required: true}
